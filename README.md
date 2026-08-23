@@ -131,7 +131,7 @@ The project is implemented using:
 
 The design was targeted for FPGA-based implementation and verification.
 
-![FPGA Chip](Chip.jpeg)
+![FPGA Chip](Chip_image.jpeg)
 
 ## Reported Results
 
